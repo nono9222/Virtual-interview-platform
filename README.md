@@ -77,3 +77,9 @@ cd frontend
 npm install
 npm run dev
 ```
+
+## Features
+- Video call with WebRTC
+- Code editor shared in real-time
+- Whiteboard & screen sharing
+- Interview recording & feedback
