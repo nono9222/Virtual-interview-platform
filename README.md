@@ -83,3 +83,6 @@ npm run dev
 - Code editor shared in real-time
 - Whiteboard & screen sharing
 - Interview recording & feedback
+
+---
+**Created by @nono9222** | October 2025
